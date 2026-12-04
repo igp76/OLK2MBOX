@@ -1,7 +1,7 @@
 ---
 title: "Cronologia delle modifiche — OLK2MBOX"
-document_revision: "3.1.0"
-revision_date: "2026-11-10"
+document_revision: "3.2.0"
+revision_date: "2026-12-04"
 locale: "it-IT"
 status: "Stabile"
 license: "GPL-3.0-or-later"
@@ -14,6 +14,13 @@ license: "GPL-3.0-or-later"
 Il progetto segue il [Versionamento Semantico](https://semver.org/lang/it/). Questo repository a radice pulita registra intenzionalmente soltanto la generazione di prodotto attualmente supportata.
 
 ## Non rilasciato — Manutenzione della compilazione e della sicurezza
+
+### 2026-12-04
+
+- Aggiornare packaging alla 26.4 e gli hook contribuiti di PyInstaller alla 2026.10, mantenendo versioni esatte e hash dei pacchetti.
+- Aggiornare insieme entrambe le azioni CodeQL, fissate ai commit completi, alla 4.39.5.
+
+### 2026-11-10
 
 - Aggiornare setuptools alla 84.2.1, correggendo GHSA-xmj3-9gf7-h52w, e aggiornare PyInstaller alla 6.22.3 e i relativi hook contribuiti alla 2026.9, mantenendo versioni esatte e hash dei pacchetti.
 - Leggere la versione richiesta di PyInstaller dal file delle dipendenze di compilazione per evitare differenze tra installazione e compilazione.
@@ -49,5 +56,6 @@ Il progetto segue il [Versionamento Semantico](https://semver.org/lang/it/). Que
 
 ## Revisione del documento
 
+- Revisione 3.2.0 — 2026-12-04: documentare l’aggiornamento combinato di dicembre delle dipendenze di compilazione e di CodeQL.
 - Revisione 3.1.0 — 2026-11-10: documentare la manutenzione non rilasciata delle dipendenze, della compilazione e dei flussi di sicurezza.
 - Revisione 3.0.0 — 2026-09-09: introduce la cronologia a radice pulita per la release corrente consolidata.

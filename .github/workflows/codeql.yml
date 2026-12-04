@@ -1,7 +1,7 @@
-# Artifact-Version: 2.1.0
-# Release-Date: 2026-11-10
+# Artifact-Version: 2.1.1
+# Release-Date: 2026-12-04
 # Stability: Stable
-# Change-Summary: Update CodeQL actions together and restore Swift analysis on macOS 15.
+# Change-Summary: Update both pinned CodeQL actions together to 4.39.5.
 # SPDX-FileCopyrightText: 2026 igp76
 # SPDX-License-Identifier: GPL-3.0-or-later
 
@@ -54,7 +54,7 @@ jobs:
           persist-credentials: false
 
       - name: Initialize CodeQL
-        uses: github/codeql-action/init@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/init@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           languages: ${{ matrix.language }}
           build-mode: ${{ matrix.build-mode }}
@@ -68,6 +68,6 @@ jobs:
           -Xswiftc -swift-version -Xswiftc 5
 
       - name: Analyze
-        uses: github/codeql-action/analyze@33d7b85da1a04171e211befe2c739303b9a4c066 # v4.39.3
+        uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           category: /language:${{ matrix.language }}

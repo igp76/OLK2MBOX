@@ -1,7 +1,7 @@
 ---
 title: "Changelog — OLK2MBOX"
-document_revision: "3.1.0"
-revision_date: "2026-11-10"
+document_revision: "3.2.0"
+revision_date: "2026-12-04"
 locale: "en-US"
 status: "Stable"
 license: "GPL-3.0-or-later"
@@ -14,6 +14,13 @@ license: "GPL-3.0-or-later"
 This project follows [Semantic Versioning](https://semver.org/). This clean-root repository intentionally records only the currently supported product generation.
 
 ## Unreleased — Build and security maintenance
+
+### 2026-12-04
+
+- Update packaging to 26.4 and PyInstaller contributed hooks to 2026.10, retaining exact versions and package hashes.
+- Update both pinned CodeQL actions together to 4.39.5.
+
+### 2026-11-10
 
 - Update setuptools to 84.2.1, addressing GHSA-xmj3-9gf7-h52w, and update PyInstaller to 6.22.3 and its contributed hooks to 2026.9 while retaining exact versions and package hashes.
 - Read the required PyInstaller version from the build requirements to prevent mismatches between installation and compilation.
@@ -49,5 +56,6 @@ This project follows [Semantic Versioning](https://semver.org/). This clean-root
 
 ## Document revision
 
+- Revision 3.2.0 — 2026-12-04: record the combined December build dependency and CodeQL update.
 - Revision 3.1.0 — 2026-11-10: document unreleased dependency, build, and security workflow maintenance.
 - Revision 3.0.0 — 2026-09-09: establish the clean-root changelog for the consolidated current release.
